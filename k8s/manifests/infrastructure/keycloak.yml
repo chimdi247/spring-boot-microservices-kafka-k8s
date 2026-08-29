@@ -740,8 +740,8 @@ data:
           "clientAuthenticatorType": "client-secret",
           "redirectUris": [
             "http://localhost:4200",
-            "http://raph247.online",
-            "http://keycloak.raph247.online"
+            "https://raph247.online",
+            "https://keycloak.raph247.online"
           ],
           "webOrigins": [
             "*"
