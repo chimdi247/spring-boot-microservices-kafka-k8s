@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: saiupadhyayula007/frontend:latest
+          image: chimdi247/spring-boot-frontend:v1
           ports:
             - containerPort: 80
 ---

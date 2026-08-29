@@ -14,8 +14,15 @@ spec:
     spec:
       containers:
         - name: inventory-service
-          image: saiupadhyayula007/new-inventory-service:latest
+          image: chimdi247/spring-boot-inventory-service:latest
           env:
+            - name: SPRING_DATASOURCE_USERNAME
+              value: root
+            - name: SPRING_DATASOURCE_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: mysql-secrets
+                  key: mysql_root_password
             - name: SPRING_DATASOURCE_URL
               valueFrom:
                 configMapKeyRef:

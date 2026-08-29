@@ -63,7 +63,7 @@ kind: PersistentVolume
 metadata:
   name: keycloak-mysql-pv
 spec:
-  storageClassName: 'standard'
+  storageClassName: 'dynamic-rwo'
   accessModes:
     - ReadWriteOnce
   capacity:

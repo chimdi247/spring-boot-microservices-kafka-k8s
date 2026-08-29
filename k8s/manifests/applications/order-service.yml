@@ -14,8 +14,15 @@ spec:
     spec:
       containers:
         - name: order-service
-          image: saiupadhyayula007/new-order-service:latest
+          image: chimdi247/spring-boot-order-service:latest
           env:
+            - name: SPRING_DATASOURCE_USERNAME
+              value: root
+            - name: SPRING_DATASOURCE_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: mysql-secrets
+                  key: mysql_root_password
             - name: SPRING_KAFKA_BOOTSTRAP-SERVERS
               valueFrom:
                 configMapKeyRef:
