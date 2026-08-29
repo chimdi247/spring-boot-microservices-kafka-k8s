@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: chimdi247/spring-boot-frontend:v1
+          image: chimdi247/spring-boot-frontend:v2
           ports:
             - containerPort: 80
 ---
