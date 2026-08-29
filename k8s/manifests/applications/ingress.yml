@@ -23,7 +23,7 @@ spec:
                 name: frontend
                 port:
                   number: 80
-    - host: keyclock.raph247.online
+    - host: keycloak.raph247.online
       http:
         paths:
           - path: /
