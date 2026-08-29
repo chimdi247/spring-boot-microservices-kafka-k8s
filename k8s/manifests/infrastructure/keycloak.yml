@@ -17,8 +17,16 @@ spec:
           image: quay.io/keycloak/keycloak:24.0.1
           ports:
             - containerPort: 8080
-          args: ["start-dev", "--import-realm"]
+          args:
+            - start-dev
+            - --import-realm
           env:
+
+            - name: KC_PROXY_HEADERS
+              value: "xforwarded"
+
+            - name: KC_HTTP_ENABLED
+              value: "true"
             - name: DB_VENDOR
               valueFrom:
                 configMapKeyRef:
