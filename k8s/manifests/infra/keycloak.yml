@@ -739,7 +739,8 @@ data:
           "alwaysDisplayInConsole": false,
           "clientAuthenticatorType": "client-secret",
           "redirectUris": [
-            "http://localhost:4200"
+            "http://localhost:4200",
+            "http://raph247.online",
           ],
           "webOrigins": [
             "*"
