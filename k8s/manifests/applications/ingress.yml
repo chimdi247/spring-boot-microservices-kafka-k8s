@@ -12,6 +12,7 @@ spec:
     - hosts:
         - raph247.online
         - keycloak.raph247.online
+        - grafana.raph247.online
       secretName: spring-shop-tls
   rules:
     - host: raph247.online
@@ -41,3 +42,13 @@ spec:
                 name: keycloak
                 port:
                   number: 8080
+    - host: grafana.raph247.online
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: grafana
+                port:
+                  number: 3000
